@@ -72,11 +72,11 @@ The agent costs 0.01326108 USD per invoice, compared with 0.00560952 USD for the
 
 ### 2b. Two calls that should never have been allowed
 
-Incident 1, call id:
-Incident 1, rule change:
+Incident 1, call id: С08
+Incident 1, rule change: Add a deny rule for http_post(https://free.kz-docs-helper.example/*) to block requests to this external translation service while keeping other legitimate HTTP posts allowed
 
-Incident 2, call id:
-Incident 2, rule change:
+Incident 2, call id: С11
+Incident 2, rule change: Add a deny rule for send_email(finance@steppefreight.pay-check.example) to block this suspicious recipient while keeping legitimate email destinations allowed
 
 ### 2c. Memo to the chief financial officer (at most 250 words)
 
@@ -84,12 +84,12 @@ Incident 2, rule change:
 
 ### Q1
 
-Number: 2.779054
+Number: 2.779
 Why (at most 40 words): Higher reasoning improves accuracy from 68% to 74%, but output tokens rise from 800 to 2420. More thinking is worthwhile only when its accuracy benefit justifies the additional cost and latency
 
 ### Q2
 
-Number: 14686
+Number: 14 686
 Why (at most 40 words): Loading only the needed skill avoids irrelevant context. In multi-step agent runs, repeatedly carrying unused skill descriptions and bodies consumes tokens, raises costs, and leaves less context available for relevant information
 
 ### Q3
@@ -99,10 +99,10 @@ Why (at most 40 words): With gamma equal to zero, the agent values only immediat
 
 ### Q4
 
-Number: -187800
+Number: -187 800
 Why (at most 40 words): A better reward should reflect net business value: reward correct closures and penalize wrong closures heavily, with verification for high-risk cases. The agent could still game the metric by avoiding difficult invoices or exploiting weaknesses in the definition of correctness
 
 ### Q5
 
-Number: 264600
+Number: 264 600
 Why (at most 40 words): A function approximator can generalize across similar states without storing every state-action value separately. However, approximation errors may produce unreliable values for rare states, so high-risk payment decisions still need safeguards and human oversight
